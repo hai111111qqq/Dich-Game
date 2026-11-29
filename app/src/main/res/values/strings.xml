@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dịch Game</string>
+    <string name="help">Dịch chữ Hán trên màn hình game sang tiếng Việt (OCR + dịch offline bằng ML Kit).\n\n1. Bấm Bắt đầu, cấp quyền hiển thị trên ứng dụng khác.\n2. Khi hệ thống hỏi quyền ghi màn hình, chọn Toàn bộ màn hình.\n3. Mở game. Chạm nút nổi Dịch để dịch, chạm lại để xoá bản dịch.\n4. Giữ nút khoảng 1 giây để bật/tắt chế độ tự động (nút xanh lá).</string>
+    <string name="btn_start">Bắt đầu</string>
+    <string name="btn_stop">Dừng</string>
+    <string name="status_idle">Chưa chạy.</string>
+    <string name="status_need_overlay">Hãy bật quyền Hiển thị trên ứng dụng khác cho Dịch Game, rồi quay lại bấm Bắt đầu.</string>
+    <string name="status_downloading">Đang tải model dịch Trung → Việt (lần đầu cần mạng)…</string>
+    <string name="status_model_ok">Model sẵn sàng. Đang xin quyền ghi màn hình…</string>
+    <string name="status_model_fail">Tải model lỗi: %s</string>
+    <string name="status_running">Đang chạy. Mở game và chạm nút nổi Dịch.</string>
+    <string name="status_denied">Bạn đã từ chối quyền ghi màn hình.</string>
+    <string name="status_stopped">Đã dừng.</string>
+</resources>
